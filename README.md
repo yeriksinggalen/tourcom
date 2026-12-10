@@ -1,64 +1,152 @@
-# TourCom
+<p align="center">
+  <img src="docs/banner.svg" alt="TourCom" width="100%">
+</p>
 
-> 📘 **Baru pertama kali membuka proyek ini?** Baca [Panduan Alur Sistem](docs/ALUR-SISTEM.md) untuk memahami arsitektur, peran pengguna, alur kerja, dan struktur database lewat diagram.
+<p align="center">
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-8.3%2B-777BB4?style=for-the-badge&logo=php&logoColor=white">
+  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-13-FF2D20?style=for-the-badge&logo=laravel&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
+  <img alt="Marketing" src="https://img.shields.io/badge/Marketing-PESO-84CC16?style=for-the-badge">
+  <img alt="Studi Kasus" src="https://img.shields.io/badge/Studi%20Kasus-BUKU%20SIM-0F766E?style=for-the-badge&logo=bookstack&logoColor=white">
+</p>
+
+<p align="center">
+  <b>Workspace kolaboratif untuk merencanakan, menjalankan, dan mengevaluasi kampanye komunikasi pemasaran digital destinasi wisata.</b>
+</p>
+
+<p align="center">
+  <a href="docs/ALUR-SISTEM.md">📘 Panduan Alur Sistem</a> ·
+  <a href="#-fitur-utama">✨ Fitur</a> ·
+  <a href="#️-tampilan-aplikasi">🖼️ Tampilan</a> ·
+  <a href="#-menjalankan-secara-lokal">🚀 Instalasi</a> ·
+  <a href="#-sitasi">📚 Sitasi</a>
+</p>
 
 ---
 
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+## 📖 Tentang
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**TourCom** memodelkan satu siklus kampanye pemasaran destinasi dari awal sampai akhir: menetapkan **persona** dan **target SMART**, mengalokasikan anggaran ke kanal **PESO** (Paid, Earned, Shared, Owned), menyusun **kalender editorial**, memastikan setiap konten **lulus audit etika**, mencatat **kinerja** (CTR, engagement, ROAS, ROI), lalu mengevaluasi hasil terhadap target. Data dikelompokkan dalam **workspace** sehingga cocok untuk kelas praktik maupun tim nyata.
 
-## About Laravel
+> [!TIP]
+> **Baru belajar?** Mulailah dari [**Panduan Alur Sistem**](docs/ALUR-SISTEM.md). Panduan ini menjelaskan arsitektur, peran pengguna, alur proses, dan struktur database lewat diagram yang mudah diikuti.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## ✨ Fitur Utama
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+- **Perencanaan kampanye**: destinasi, kanal media sosial, kampanye, persona, target SMART
+- **Alokasi PESO**: anggaran per kanal Paid, Earned, Shared, dan Owned
+- **Kalender editorial**: draf, jadwal, dan publikasi konten per kanal
+- **Audit etika 5 aspek**: privasi, hak cipta, transparansi sponsor, aksesibilitas, etika AI
+- **Interaksi & insiden**: pencatatan percakapan dengan SLA dan penanganan krisis reputasi
+- **Metrik kinerja**: CTR, engagement rate, konversi, CPC, CPA, ROAS, ROI dihitung otomatis
+- **Evaluasi & ekspor**: perbandingan dengan target SMART dan laporan CSV
+- **Workspace multi-peran**: mode simulasi atau live, peran per workspace
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 👥 Peran Pengguna
 
-## Learning Laravel
+| Peran | Yang bisa dilakukan |
+|---|---|
+| Administrator | Kelola anggota, peran, dan workspace |
+| Lecturer / Destination Manager | Perencanaan kampanye, target, alokasi PESO, evaluasi |
+| Content Creator | Menulis konten di kalender editorial |
+| Ethics Reviewer | Mengaudit etika setiap versi konten |
+| Community Manager | Interaksi audiens dan insiden reputasi |
+| Digital Analyst | Kinerja konten, evaluasi, prioritas optimasi |
+| Student | Mengerjakan modul praktik kampanye |
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 🖼️ Tampilan Aplikasi
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+<table>
+<tr><td width="50%" align="center"><img src="docs/screenshots/01_beranda.jpg" alt="Beranda"><br><sub><b>Beranda</b></sub></td><td width="50%" align="center"><img src="docs/screenshots/02_dashboard.jpg" alt="Ringkasan studio"><br><sub><b>Ringkasan studio</b></sub></td></tr>
+<tr><td width="50%" align="center"><img src="docs/screenshots/03_kampanye.jpg" alt="Daftar kampanye"><br><sub><b>Daftar kampanye</b></sub></td><td width="50%" align="center"><img src="docs/screenshots/04_kalender_konten.jpg" alt="Kalender editorial"><br><sub><b>Kalender editorial</b></sub></td></tr>
+<tr><td width="50%" align="center"><img src="docs/screenshots/05_kinerja.jpg" alt="Kinerja konten"><br><sub><b>Kinerja konten</b></sub></td></tr>
+</table>
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
 
-## Agentic Development
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## 🧭 Gambaran Arsitektur
 
-```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+```mermaid
+flowchart LR
+    A["Kampanye<br/>+ persona + target SMART"] --> B["Alokasi PESO"]
+    B --> C["Konten"] --> D{"Audit etika"}
+    D -->|"Lulus"| E["Terbit"]
+    D -->|"Revisi"| C
+    E --> F["Metrik kinerja"] --> G["Evaluasi SMART"] --> H["Prioritas optimasi"]
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Penjelasan lengkap setiap alur, beserta diagram status dan ERD, ada di [**docs/ALUR-SISTEM.md**](docs/ALUR-SISTEM.md).
 
-## Contributing
+## 🛠️ Teknologi
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Komponen | Teknologi |
+|---|---|
+| Backend | Laravel 13, PHP 8.3+ |
+| Tampilan | Blade, Tailwind CSS 4 |
+| Logika domain | `app/TourCom/` (Catalog, Records, Performance, Workspace) |
+| Database | MySQL/MariaDB atau SQLite |
 
-## Code of Conduct
+## 🚀 Menjalankan Secara Lokal
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+**Prasyarat:** PHP 8.3+, Composer 2, Node.js 20 atau lebih baru, dan MySQL/MariaDB (misalnya lewat XAMPP). SQLite juga bisa dipakai untuk mencoba.
 
-## Security Vulnerabilities
+```bash
+git clone https://github.com/yeriksinggalen/tourcom.git
+cd tourcom
+composer install
+npm install
+cp .env.example .env          # sesuaikan koneksi database
+php artisan key:generate
+php artisan migrate --seed    # membuat tabel dan data contoh
+php artisan storage:link
+npm run build
+php artisan serve             # buka http://127.0.0.1:8000
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Halaman masuk ada di `/masuk`.
 
-## License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+**Akun demo** (dibuat oleh seeder, hanya untuk komputer lokal):
+
+| Peran | Login | Kata sandi |
+|---|---|---|
+| Administrator | `admin@tourcom.test` | `123456789` |
+| Dosen | `lecturer@tourcom.test` | `123456789` |
+| Mahasiswa | `student@tourcom.test` | `123456789` |
+| Peran lain | `manager@ / community@ / creator@ / reviewer@ / analyst@tourcom.test` | `123456789` |
+
+## 📁 Struktur Proyek
+
+```
+app/
+├── Http/Controllers/   # logika halaman
+├── Models/             # model Eloquent (tabel database)
+├── TourCom/            # katalog modul, aturan simpan, rumus metrik
+routes/web.php           # daftar URL
+database/
+├── migrations/         # struktur tabel
+└── seeders/            # data contoh
+resources/views/        # tampilan Blade
+docs/
+├── ALUR-SISTEM.md      # panduan alur sistem untuk pemula
+├── screenshots/        # tangkapan layar aplikasi
+└── banner.svg
+```
+
+## 📚 Sitasi
+
+Repositori ini dipakai sebagai studi kasus dalam buku **Sistem Informasi Manajemen (BUKU SIM)**. Jika Anda merujuknya, gunakan format berikut:
+
+```text
+Yerik Afrianto Singgalen. (2026). TourCom: Platform Studio Komunikasi Pemasaran Digital Destinasi Wisata [Perangkat lunak]. GitHub. https://github.com/yeriksinggalen/tourcom
+```
+
+## 👤 Pengembang
+
+**Yerik Afrianto Singgalen**. Karya inovasi sistem informasi pariwisata.
+
+Lihat juga karya lain dalam seri ini: [NusantaraXR](https://github.com/yeriksinggalen/ar-vr) · [GeoTour](https://github.com/yeriksinggalen/geotour) · [TourDev](https://github.com/yeriksinggalen/tourdev) · [TourLink](https://github.com/yeriksinggalen/tourlink) · [Tourism360](https://github.com/yeriksinggalen/tourism360) · [UrbanCap](https://github.com/yeriksinggalen/urbancap)
+
+---
+
+<p align="center"><sub>Dibuat dengan Laravel · Dokumentasi alur sistem ada di <a href="docs/ALUR-SISTEM.md">docs/ALUR-SISTEM.md</a></sub></p>
